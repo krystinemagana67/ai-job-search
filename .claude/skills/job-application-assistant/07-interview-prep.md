@@ -16,26 +16,57 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+## STAR Candidates (Complete Manually)
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Managing the club budget and reimbursements
+**Source:** CV - Treasurer/Bookkeeper, Body Hair and Self-Care Collective Club
+**What happened:** Managed a $1,000 club budget, processing an average of 5 reimbursements and 2 vendor payments monthly.
+**Why it matters:** Demonstrates bookkeeping accuracy, financial responsibility, and detail orientation - can answer "tell me about a time you managed a budget/financial process."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Catching and correcting reconciliation discrepancies
+**Source:** CV - Treasurer/Bookkeeper, Body Hair and Self-Care Collective Club
+**What happened:** Reconciled reimbursement records against transaction logs 2-3 times per month, identifying and correcting data entry discrepancies.
+**Why it matters:** Answers "tell me about a time you caught an error" or "how do you ensure accuracy in your work."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### End-to-end bookkeeping for a small business
+**Source:** CV/LinkedIn - Cofounder, K.A.M Shop
+**What happened:** Built and maintained income statements and general ledgers, tracked COGS by reconciling inventory against units sold.
+**Why it matters:** Shows full-cycle bookkeeping ownership and entrepreneurial initiative - useful for "describe your hands-on bookkeeping experience."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Preparing a tax return as part of a team
+**Source:** CV - Individual Taxation Project, UCR
+**What happened:** Prepared a complete Form 1040 individual income tax return in an 8-person team, with accuracy validated through instructor review.
+**Why it matters:** Demonstrates technical tax knowledge and teamwork - answers "describe a time you worked in a team to complete technical work."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Training incoming staff as Student Lead
+**Source:** CV - Student Lead, UCR Dining Hall
+**What happened:** Trained incoming student staff on register operations and facility procedures.
+**Why it matters:** Shows leadership and communication skills - answers "tell me about a time you trained or mentored someone."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 

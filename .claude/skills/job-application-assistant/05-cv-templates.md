@@ -36,17 +36,19 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force the name and section headings to render in moderncv blue (color1).
-% Default banking leaves them black: moderncvstylebanking.sty's \colorlet
-% copies (not aliases) the pre-scheme accent colour, so the name colours are
-% frozen before \moderncvcolor runs. Re-let them after. \namefont is the hook
-% every name-style macro routes through, so this also works on moderncv 2.3.1
-% (Debian/Ubuntu apt), which has no \firstnamestyle/\lastnamestyle at all.
+% Force the name and section headings to render in the candidate's chosen
+% accent colour (titlecolor, FFC2F8). Default banking leaves them black:
+% moderncvstylebanking.sty's \colorlet copies (not aliases) the pre-scheme
+% accent colour, so the name colours are frozen before \moderncvcolor runs.
+% Re-let them after. \namefont is the hook every name-style macro routes
+% through, so this also works on moderncv 2.3.1 (Debian/Ubuntu apt), which has
+% no \firstnamestyle/\lastnamestyle at all.
+\definecolor{titlecolor}{HTML}{FFC2F8}
 \renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
-\colorlet{firstnamecolor}{color1}
-\colorlet{lastnamecolor}{color1}
-\colorlet{namecolor}{color1}
-\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+\colorlet{firstnamecolor}{titlecolor}
+\colorlet{lastnamecolor}{titlecolor}
+\colorlet{namecolor}{titlecolor}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{titlecolor}#1}}
 % Banking's awesome icon set renews \labelitemi as a FontAwesome circle whose
 % ToUnicode maps to U+1F7E4, so each bullet extracts as an emoji in the PDF
 % text layer that ATS parsers read. Use moderncv.cls's own text bullet instead.
@@ -70,7 +72,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Krystine Magana - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -80,16 +82,12 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-% Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
-% One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
-% No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+\name{Krystine}{Magana}
+\address{403 Sunrise Terrace, Palmdale, CA 93551}{}{}
+\phone[mobile]{661-208-2229}
+\email{krystine.elissam@gmail.com}
+% Print the URL as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
+\extrainfo{\urlstyle{same}\href{https://www.linkedin.com/in/krystineemagana}{\nolinkurl{https://www.linkedin.com/in/krystineemagana}}}
 
 \begin{document}
 \makecvtitle
@@ -107,7 +105,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 
 ### Color overrides
 
-The `\renewcommand*` on `\namefont` and the three `\colorlet` lines in the preamble are required on lualatex+MiKTeX. Without them the name and section headings render in black even though `\moderncvcolor{blue}` is set, which looks inconsistent with the rest of the blue accent scheme (links, bullet markers, contact icons). The cause: `moderncvstylebanking.sty` defines the name colours with `\colorlet`, which *copies* the accent colour as it is before the scheme is applied, so the name colours are frozen to the pre-scheme value; re-assigning them with `\colorlet` after `\moderncvcolor{blue}` (as the preamble does) re-pins them to `color1`. `\namefont` is the shared hook every name-style macro routes through, so the block is version-agnostic - including moderncv 2.3.1 from Debian/Ubuntu apt, which has no `\firstnamestyle`/`\lastnamestyle` at all. Both names render bold; if you prefer regular weight, change `\bfseries` to `\mdseries` in the `\namefont` line (the weight now lives there, so it applies to the whole name). Don't drop the overrides - on most modern installs the defaults render visibly wrong.
+The `\definecolor`, the `\renewcommand*` on `\namefont`, the three `\colorlet` lines and the `\sectionstyle` override in the preamble are required on lualatex+MiKTeX. Without them the name and section headings render in black. They force both to use `titlecolor`, a custom color defined via `\definecolor{titlecolor}{HTML}{FFC2F8}` - this is the candidate's chosen accent color and the **default for all CVs** going forward, not moderncv's built-in blue (`color1`). The cause: `moderncvstylebanking.sty` defines the name colours with `\colorlet`, which *copies* the accent colour as it is before the scheme is applied, so the name colours are frozen to the pre-scheme value; re-assigning them with `\colorlet` after `\moderncvcolor{blue}` (as the preamble does) re-pins them. `\namefont` is the shared hook every name-style macro routes through, so the block is version-agnostic - including moderncv 2.3.1 from Debian/Ubuntu apt, which has no `\firstnamestyle`/`\lastnamestyle` at all. Both names render bold; if you prefer regular weight, change `\bfseries` to `\mdseries` in the `\namefont` line. Don't drop the overrides - on most modern installs the defaults render visibly wrong. Only change the hex value if the candidate explicitly asks for a different accent color.
 
 ### Spacing inside itemize lists (important)
 
@@ -225,11 +223,11 @@ If there is a gap in your employment history:
 Wherever the CV names a verifiable artifact - a public project, a hackathon entry, a publication - carry its link (`\href`) so a reader can verify the claim in one click. A CV whose strongest claims are checkable reads as more credible everywhere else too.
 
 ### Honors and Awards
-- Keep format brief, one line each
+- **Omit this section from CVs by default.** User preference: only include if explicitly requested for a specific application.
 
 ### References
-- List 2-4 references with name, title, company, and contact
-- End with: "More references are available upon request."
+- **Omit this section from CVs by default.** User preference: only include if explicitly requested for a specific application.
+- If requested: list 2-4 references with name, title, company, and contact, or "Available upon request."
 - **Do not attach reference letters** - employers typically contact references directly
 
 ### LaTeX Special Characters (important)
@@ -375,7 +373,7 @@ Cut the lowest-total-score line first, regardless of which section it sits in.
 
 ## Recommended Section Order
 
-The section order varies by role type:
+The section order varies by role type. Honors/Awards and References are omitted by default per user preference (see above) - only add them back if explicitly requested for a specific application.
 
 **For technical / data science / ML roles:**
 1. Profile statement / elevator pitch
@@ -383,13 +381,12 @@ The section order varies by role type:
 3. Professional Experience (reverse chronological)
 4. Education (reverse chronological)
 5. Languages
-6. Publications & Awards
-7. References
 
 **For domain-specific / specialist roles:**
 1. Profile statement / elevator pitch
 2. Core competencies / Skills
 3. Education (reverse chronological) - credentials are a key qualifier
 4. Professional Experience (reverse chronological)
-5. Publications & Awards
-6. References
+5. Languages
+
+Publications is not applicable to this candidate's profile - omit unless a future role specifically calls for it.

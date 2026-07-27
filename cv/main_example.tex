@@ -1,4 +1,4 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - Krystine Magana
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
@@ -10,17 +10,19 @@
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force the name and section headings to render in moderncv blue (color1).
-% Default banking leaves them black: moderncvstylebanking.sty's \colorlet
-% copies (not aliases) the pre-scheme accent colour, so the name colours are
-% frozen before \moderncvcolor runs. Re-let them after. \namefont is the hook
-% every name-style macro routes through, so this also works on moderncv 2.3.1
-% (Debian/Ubuntu apt), which has no \firstnamestyle/\lastnamestyle at all.
+% Force the name and section headings to render in the candidate's chosen
+% accent colour (titlecolor, FFC2F8). Default banking leaves them black:
+% moderncvstylebanking.sty's \colorlet copies (not aliases) the pre-scheme
+% accent colour, so the name colours are frozen before \moderncvcolor runs.
+% Re-let them after. \namefont is the hook every name-style macro routes
+% through, so this also works on moderncv 2.3.1 (Debian/Ubuntu apt), which has
+% no \firstnamestyle/\lastnamestyle at all.
+\definecolor{titlecolor}{HTML}{FFC2F8}
 \renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
-\colorlet{firstnamecolor}{color1}
-\colorlet{lastnamecolor}{color1}
-\colorlet{namecolor}{color1}
-\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+\colorlet{firstnamecolor}{titlecolor}
+\colorlet{lastnamecolor}{titlecolor}
+\colorlet{namecolor}{titlecolor}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{titlecolor}#1}}
 % Banking's awesome icon set renews \labelitemi as a FontAwesome circle whose
 % ToUnicode maps to U+1F7E4, so each bullet extracts as an emoji in the PDF
 % text layer that ATS parsers read. Use moderncv.cls's own text bullet instead.
@@ -44,7 +46,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Krystine Magana - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -54,16 +56,12 @@
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-% Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
-% One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
-% No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+\name{Krystine}{Magana}
+\address{403 Sunrise Terrace, Palmdale, CA 93551}{}{}
+\phone[mobile]{661-208-2229}
+\email{krystine.elissam@gmail.com}
+% Print the URL as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
+\extrainfo{\urlstyle{same}\href{https://www.linkedin.com/in/krystineemagana}{\nolinkurl{https://www.linkedin.com/in/krystineemagana}}}
 
 \begin{document}
 
@@ -74,7 +72,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Accounting graduate of UC Riverside (BS, Accounting and Auditing concentration, June 2026) pursuing CPA licensure. Hands-on bookkeeping experience managing budgets, reconciling accounts, and producing financial reports for a student organization and a small business. Proficient in QuickBooks Online, Excel, and Google Sheets, with coursework in individual and corporate taxation, accounting information systems, and auditing.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -84,15 +82,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Bookkeeping}: Accounts payable/receivable, reimbursement processing, reconciliation, general ledger maintenance
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Financial Reporting}: Monthly financial reports, income statements, budget tracking and analysis
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Accounting Software}: QuickBooks Online, Microsoft Excel (VLOOKUP), Google Sheets
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Taxation}: Individual (Form 1040) and entity-level tax analysis (coursework and projects)
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{GAAP Knowledge}: Applied generally accepted accounting principles in maintaining audit-ready records
 
 \end{itemize}
 
@@ -105,31 +103,31 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2024--2026}{Treasurer/Bookkeeper}{Body Hair and Self-Care Collective Club}{Riverside, CA}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item Managed a \$1,000 club budget, processing an average of 5 reimbursements and 2 vendor payments monthly with full accuracy in Excel and QuickBooks
+    \item Reconciled reimbursement records against transaction logs 2-3 times per month, identifying and correcting data entry discrepancies
+    \item Delivered monthly financial reports to club president and co-treasurer during board meetings to support data-driven budget decisions
+    \item Applied generally accepted accounting principles to maintain organized, audit-ready financial records
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2021--2022}{Cofounder}{K.A.M Shop (Startup Clothing Brand)}{Palmdale, CA}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item Managed end-to-end bookkeeping for a small business generating approximately \$900 in monthly revenue across 30 units sold per month
+    \item Built and maintained income statements and general ledgers in Google Sheets to track transactions, expenses, and inventory
+    \item Tracked cost of goods sold by reconciling inventory counts against units sold
+    \item Managed vendor relationships and accounts payable while balancing full-time coursework
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2023--2026}{Cashier, Server, and Student Lead}{Lothian UCR Dining Hall}{Riverside, CA}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item Trained incoming student staff on register operations and facility procedures as Student Lead
 \end{itemize}}}
 
 \end{itemize}
@@ -142,14 +140,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2022--2026}{BS in Business Administration, Accounting and Auditing concentration}{University of California, Riverside}{Riverside, CA}{}{\vspace{1pt}
+Relevant coursework: Intermediate Financial Accounting, Accounting Information Systems, Individual Taxation, Corporation Tax, Quality Assurance in Auditing. Dean's Honors List (Summer 2025).
 }}
 
 \end{itemize}
@@ -161,37 +153,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
-% ============================================================
-
-\section{References}
-\vspace{1pt}
-\begin{itemize}
-\item{Available upon request.}
+\item English (native/fluent), Spanish.
 \end{itemize}
 
 \end{document}

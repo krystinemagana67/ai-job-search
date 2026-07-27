@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Bookkeeping, budget tracking and reconciliation, financial reporting, QuickBooks Online, Excel (incl. VLOOKUP), Google Sheets, individual/entity taxation fundamentals (coursework), general accounting principles
+**Moderate match areas:** Auditing fundamentals (coursework only, no professional audit experience), accounting information systems, corporate/entity tax analysis
+**Weak match areas:** Advanced/specialized audit or forensic accounting, management consulting, corporate finance beyond intro coursework
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Student-organization treasurer/bookkeeper work, small-business bookkeeping (K.A.M Shop)
+**Moderate:** General customer service and cash handling (Subway, UCR Dining Hall)
+**Entry-level:** Accounting internships, bookkeeping (entry-level), tax internships, audit internships, accounting clerk positions
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -113,19 +113,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Land an entry-level role in accounting, bookkeeping, tax, or audit (internship or entry-level position) that builds toward CPA licensure
+- Gain hands-on professional experience to complement UCR coursework
+- Build toward a staff accountant role over time
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: Organized, detail-oriented work - reconciliation, budget tracking, financial reporting, structured processes
+- Tasks that drain: Being handed unfamiliar tasks/tools without adequate training or support
+- Non-task factors: team-oriented culture, structured onboarding/mentorship, openness to verbal questions and deliberation before decisions
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Minimum acceptable salary is $60,000 USD; below that is a deal-breaker regardless of other fit
+- **Flexibility**: Searching from Palmdale, CA. Strong preference for remote roles. Open to onsite/hybrid within the Santa Barbara-to-San Francisco corridor (Central Coast, Bay Area), west of Interstate 5. Commuting and relocating are both feasible if the role warrants it. No unpaid internships or unpaid roles of any kind.
+- **Professional development**: Pursuing CPA licensure; values employers that offer structured training/mentorship for entry-level staff
 
 ### 6. Salary Benchmark (Optional)
 

@@ -83,7 +83,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 
 % Personal data
 \name{Krystine}{Magana}
-\address{403 Sunrise Terrace, Palmdale, CA 93551}{}{}
+\address{Salinas, CA}{}{}
 \phone[mobile]{661-208-2229}
 \email{krystine.elissam@gmail.com}
 % Print the URL as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.

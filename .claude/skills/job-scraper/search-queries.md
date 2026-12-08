@@ -48,6 +48,9 @@ site:linkedin.com/jobs "accounting internship" remote OR California
 site:linkedin.com/jobs "bookkeeping" entry level California
 site:handshake.com "accounting internship"
 site:linkedin.com/jobs "accounts payable" entry level California
+site:linkedin.com/jobs "staff accountant" new grad OR "recent graduate" California
+site:linkedin.com/jobs "junior accountant" OR "accounting associate" California
+site:linkedin.com/jobs "accounts receivable" entry level California
 ```
 
 ### Priority 2: Tax & Audit Internships
@@ -67,6 +70,8 @@ These match coursework and domain interest.
 site:linkedin.com/jobs "tax internship" California
 site:linkedin.com/jobs "audit internship" California
 site:handshake.com "tax internship" OR "audit internship"
+site:linkedin.com/jobs "tax associate" OR "junior auditor" OR "audit associate" California
+site:linkedin.com/jobs "seasonal tax preparer" California
 ```
 
 ### Priority 3: Accounting Clerk & Adjacent Roles
@@ -86,6 +91,10 @@ Adjacent roles Krystine could pivot into.
 site:linkedin.com/jobs "accounting clerk" California
 site:linkedin.com/jobs "QuickBooks" bookkeeper remote OR California
 site:linkedin.com/jobs "accounting assistant" California
+site:linkedin.com/jobs "accounts payable clerk" OR "accounts receivable clerk" California
+site:linkedin.com/jobs "payroll clerk" OR "payroll specialist" entry level California
+site:linkedin.com/jobs "billing specialist" OR "accounting technician" California
+site:linkedin.com/jobs "financial analyst I" entry level California
 ```
 
 ### Priority 4: Broader Search (Wider Net)
@@ -104,13 +113,63 @@ site:linkedin.com/jobs "GAAP" entry level remote OR California
 site:linkedin.com/jobs bookkeeping OR accounting remote
 ```
 
+### Priority 5: Credential & Software Stretch Terms
+
+Not skills Krystine currently has - these are search terms to surface postings that mention them alongside entry-level accounting titles, since some employers list them as "nice to have" rather than required.
+
+```
+site:linkedin.com/jobs "CPA track" OR "CPA exam eligible" OR "CPA candidate" California
+site:linkedin.com/jobs "enrolled agent" OR "EA" tax California
+site:linkedin.com/jobs "NetSuite" OR "Sage Intacct" OR "Xero" entry level California
+site:linkedin.com/jobs "SAP" OR "Oracle Financials" OR "ADP" accounting entry level California
+site:linkedin.com/jobs "Bill.com" OR "Concur" accounting remote OR California
+```
+
+### Priority 6: CPA Firm Career Pages (WebSearch fallback only)
+
+These regional/mid-size CPA and advisory firms are **not** on Greenhouse,
+Workday, or Lever (confirmed by live API testing while building
+`greenhouse-search`/`workday-search`/`lever-search`) - there is no CLI that
+can reach them, so this WebSearch `site:` fallback is the only way `/scrape`
+covers them at all. Domains below are each firm's actual careers URL
+(user-provided), not guessed:
+
+| Firm | Careers domain/path |
+|---|---|
+| CBIZ | `ebez.fa.us2.oraclecloud.com` (Oracle Cloud tenant - unique to CBIZ) |
+| RSM | `jobs.rsmus.com` |
+| BDO | `ebqb.fa.us2.oraclecloud.com` (Oracle Cloud tenant - unique to BDO) |
+| CohnReznick | `cohnreznick.com/careers` |
+| Crowe | `careers.crowe.com` |
+| Forvis Mazars | `jobs.forvismazars.us` |
+| Eide Bailly | `careers.eidebailly.com` |
+| Wipfli | `careers.wipfli.com` |
+| Citrin Cooperman | `paycomonline.net` (shared Paycom platform - **not** company-specific, so every query below includes "Citrin Cooperman" as a keyword to disambiguate from other Paycom-hosted employers) |
+
+```
+site:ebez.fa.us2.oraclecloud.com "staff accountant" OR "accounting associate"
+site:jobs.rsmus.com "staff accountant" OR "audit associate" California
+site:ebqb.fa.us2.oraclecloud.com "staff accountant" OR "accounting associate"
+site:cohnreznick.com/careers "staff accountant" OR "early career"
+site:careers.crowe.com "staff accountant" OR "student"
+site:jobs.forvismazars.us "staff accountant" California
+site:careers.eidebailly.com "staff accountant" California
+site:careers.wipfli.com "staff accountant" California
+site:paycomonline.net "Citrin Cooperman" "staff accountant" OR "accounting associate"
+```
+
 ## Location Filter
 
-Krystine is searching from Palmdale, CA. Strong remote preference; commuting and relocating are both feasible. When evaluating results, use these tiers:
+Krystine is searching from Salinas, CA. Strong remote preference; commuting and relocating are both feasible. When evaluating results, use these tiers:
 - **Ideal:** Fully remote (USA)
-- **Acceptable:** Onsite/hybrid anywhere in the Santa Barbara-to-San Francisco corridor, west of Interstate 5 (Central Coast, Bay Area)
-- **Borderline:** Onsite roles in the greater Los Angeles / Antelope Valley area near Palmdale (discuss with Krystine - relocation/commute is doable but not the stated preference)
-- **Too far:** Onsite roles outside California with no remote option, or onsite roles east of Interstate 5 / outside the Santa Barbara-San Francisco corridor
+- **Acceptable:** Onsite/hybrid ONLY in:
+  - Santa Barbara
+  - The Bay Area (San Francisco, San Jose, Oakland, and surrounding Bay Area cities)
+  - Sacramento / Central Valley (Sacramento, Davis, Roseville, Stockton, Modesto)
+  - Northern California's North Coast (Santa Rosa, Sonoma, Mendocino, Eureka/Humboldt)
+- **Too far:** Everything else onsite - including greater Los Angeles / Antelope Valley (near Palmdale), San Diego, Ventura County/Central Coast cities other than Santa Barbara, the Sierra/Tahoe area, the far north (Redding/Chico), and anywhere outside California with no remote option
+
+This is a narrower scope than the original wide-open California search - onsite/hybrid roles in greater LA/Antelope Valley, San Diego, or Central Coast cities other than Santa Barbara are Too far unless fully remote. Sacramento/Central Valley and the North Coast were added back in as Acceptable regions within Northern California.
 
 ## Language Filter
 
@@ -119,6 +178,11 @@ Your working languages and levels are in CLAUDE.md's Languages table. When filte
 ## Date Filter
 
 Only include jobs posted within the last 14 days, matching `/scrape` Step 1b.3: use a supported recency filter or filter the returned publication dates client-side. A future application deadline does not bypass this discovery window; `/rank` handles deadline expiry and urgency separately after discovery. If a posting date cannot be determined, include it but flag as "date unknown".
+
+**Start date preference:** Prioritize postings with a near-term start date - ideally starting in 2026 (this includes internships listed as Fall 2026, Winter/Spring 2026, or "start immediately"/"ASAP"). Krystine graduates June 2026, so:
+- Roles starting anytime in 2026 (internships or entry-level/new-grad roles) are the target.
+- Postings for internships starting **2027 or later** (e.g. "Summer 2027 internship") should be deprioritized/flagged as lower priority rather than excluded, since they may still be worth applying to early but aren't the current focus.
+- If a posting doesn't state a start date, include it as normal (don't penalize) but note "start date unknown" in the scrape output.
 
 ## Adapting Queries
 

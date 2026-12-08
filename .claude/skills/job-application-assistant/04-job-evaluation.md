@@ -123,8 +123,8 @@ Does this role advance career goals and contain tasks that energize?
 - Non-task factors: team-oriented culture, structured onboarding/mentorship, openness to verbal questions and deliberation before decisions
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: Minimum acceptable salary is $60,000 USD; below that is a deal-breaker regardless of other fit
-- **Flexibility**: Searching from Palmdale, CA. Strong preference for remote roles. Open to onsite/hybrid within the Santa Barbara-to-San Francisco corridor (Central Coast, Bay Area), west of Interstate 5. Commuting and relocating are both feasible if the role warrants it. No unpaid internships or unpaid roles of any kind.
+- **Security**: Minimum acceptable salary is $60,000 USD for full-time roles; below that is a deal-breaker regardless of other fit. Exception (confirmed 2026-10-17): a *paid* internship below the floor is acceptable as a short-term bridge. Exception (confirmed 2026-11-30): while the candidate is unemployed, full-time bridge roles below the floor are acceptable; flag the gap to the user instead of stopping.
+- **Flexibility**: Searching from Salinas, CA. Strong preference for remote roles. Onsite/hybrid acceptable ONLY in Santa Barbara, the Bay Area, Sacramento/Central Valley, or Northern California's North Coast. Commuting and relocating are both feasible if the role warrants it. No unpaid internships or unpaid roles of any kind.
 - **Professional development**: Pursuing CPA licensure; values employers that offer structured training/mentorship for entry-level staff
 
 ### 6. Salary Benchmark (Optional)

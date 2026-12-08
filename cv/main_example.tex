@@ -6,7 +6,7 @@
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
-\documentclass[11pt,a4paper,sans]{moderncv}
+\documentclass[11pt,letterpaper,sans]{moderncv}
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
@@ -27,6 +27,12 @@
 % ToUnicode maps to U+1F7E4, so each bullet extracts as an emoji in the PDF
 % text layer that ATS parsers read. Use moderncv.cls's own text bullet instead.
 \renewcommand*{\labelitemi}{\strut\textcolor{color1}{\large\rmfamily\textbullet}}
+
+% ATS: drop icon glyphs from the contact line (they extract as junk text
+% like "MOBILE-A" and replacement characters) and use a plain-text separator.
+\renewcommand*{\mobilephonesymbol}{}
+\renewcommand*{\emailsymbol}{}
+\renewcommand*{\makeheaddetailssymbol}{~|~}
 
 \usepackage[utf8]{inputenc}
 % pdflatex fallback only (the documented engine is lualatex, which skips this
@@ -54,14 +60,14 @@
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
 \name{Krystine}{Magana}
-\address{403 Sunrise Terrace, Palmdale, CA 93551}{}{}
+\address{Salinas, CA 93907}{}{}
 \phone[mobile]{661-208-2229}
 \email{krystine.elissam@gmail.com}
-% Print the URL as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
-\extrainfo{\urlstyle{same}\href{https://www.linkedin.com/in/krystineemagana}{\nolinkurl{https://www.linkedin.com/in/krystineemagana}}}
+\extrainfo{\href{https://www.linkedin.com/in/krystineemagana}{linkedin.com/in/krystineemagana}}
 
 \begin{document}
 
@@ -72,25 +78,25 @@
 % ============================================================
 
 \vspace{6pt}
-\small{Accounting graduate of UC Riverside (BS, Accounting and Auditing concentration, June 2026) pursuing CPA licensure. Hands-on bookkeeping experience managing budgets, reconciling accounts, and producing financial reports for a student organization and a small business. Proficient in QuickBooks Online, Excel, and Google Sheets, with coursework in individual and corporate taxation, accounting information systems, and auditing.}
+\small{Accounting graduate of UC Riverside (BS, Accounting and Auditing concentration, June 2026; accounting major GPA 3.5), CPA-eligible with the 150-hour educational requirement met. Hands-on bookkeeping experience in accounts payable, accounts receivable, reconciliation, and financial reporting for a student organization and a small business. Proficient in QuickBooks Online, Excel, and Google Sheets, with strong attention to detail and coursework in individual and corporate taxation, accounting information systems, and auditing.}
 
 % ============================================================
-%     CORE COMPETENCIES
+%     SKILLS
 % ============================================================
 
-\section{Core Competencies}
+\section{Skills}
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{Bookkeeping}: Accounts payable/receivable, reimbursement processing, reconciliation, general ledger maintenance
+\item \textbf{Bookkeeping}: Accounts payable, accounts receivable, customer invoicing, vendor payments, reimbursement processing, reconciliation, general ledger maintenance, data entry
 
-\item \textbf{Financial Reporting}: Monthly financial reports, income statements, budget tracking and analysis
+\item \textbf{Financial Reporting}: Monthly financial reports, income statements, cost of goods sold (COGS) tracking, budget tracking and analysis
 
-\item \textbf{Accounting Software}: QuickBooks Online, Microsoft Excel (VLOOKUP), Google Sheets
+\item \textbf{Software}: QuickBooks Online, Microsoft Excel (VLOOKUP), Google Sheets, Microsoft Word, Microsoft Copilot
 
-\item \textbf{Taxation}: Individual (Form 1040) and entity-level tax analysis (coursework and projects)
+\item \textbf{Taxation}: Individual tax return preparation (Form 1040) and entity-level tax analysis (coursework and projects)
 
-\item \textbf{GAAP Knowledge}: Applied generally accepted accounting principles in maintaining audit-ready records
+\item \textbf{Accounting Fundamentals}: Debits and credits, journal entries (coursework), GAAP applied in maintaining audit-ready records
 
 \end{itemize}
 
@@ -103,10 +109,11 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{2024--2026}{Treasurer/Bookkeeper}{Body Hair and Self-Care Collective Club}{Riverside, CA}{}{\vspace{1pt}
+\item{\cventry{Sep 2024 -- Jun 2026}{Body Hair and Self-Care Collective Club}{Treasurer/Bookkeeper}{Riverside, CA}{}{\vspace{1pt}
 \begin{itemize}
     \item Managed a \$1,000 club budget, processing an average of 5 reimbursements and 2 vendor payments monthly with full accuracy in Excel and QuickBooks
     \item Reconciled reimbursement records against transaction logs 2-3 times per month, identifying and correcting data entry discrepancies
+    \item Demonstrated attention to detail by catching a one-digit discrepancy between a receipt and the reimbursement tracker, correcting the entry and preventing an overpayment; made receipt-to-tracker verification standard practice
     \item Delivered monthly financial reports to club president and co-treasurer during board meetings to support data-driven budget decisions
     \item Applied generally accepted accounting principles to maintain organized, audit-ready financial records
 \end{itemize}}}
@@ -114,20 +121,48 @@
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{2021--2022}{Cofounder}{K.A.M Shop (Startup Clothing Brand)}{Palmdale, CA}{}{\vspace{1pt}
+\item{\cventry{Jun 2021 -- Oct 2022}{K.A.M Shop (Gym Apparel Small Business)}{Bookkeeper}{Palmdale, CA}{}{\vspace{1pt}
 \begin{itemize}
-    \item Managed end-to-end bookkeeping for a small business generating approximately \$900 in monthly revenue across 30 units sold per month
+    \item Managed end-to-end bookkeeping independently for a small business generating approximately \$900 in monthly revenue across 30 units sold per month
     \item Built and maintained income statements and general ledgers in Google Sheets to track transactions, expenses, and inventory
+    \item Handled accounts receivable for customer sales, invoicing customers and recording payments received
     \item Tracked cost of goods sold by reconciling inventory counts against units sold
-    \item Managed vendor relationships and accounts payable while balancing full-time coursework
+    \item Managed accounts payable and vendor relationships, entering vendor bills and coding each to the correct general ledger account while balancing full-time coursework
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{2023--2026}{Cashier, Server, and Student Lead}{Lothian UCR Dining Hall}{Riverside, CA}{}{\vspace{1pt}
+\needspace{6\baselineskip}
+\item{\cventry{Sep 2023 -- Jun 2026}{Lothian UCR Dining Hall}{Cashier, Server, and Student Lead}{Riverside, CA}{}{\vspace{1pt}
 \begin{itemize}
     \item Trained incoming student staff on register operations and facility procedures as Student Lead
+    \item Enforced facility conduct standards independently when upper management was not present
+    \item Resolved communication gaps by calling quick huddles to reassign unanswered tasks and reset expectations for timely responses
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     ACADEMIC PROJECTS
+% ============================================================
+
+\section{Academic Projects}
+\vspace{1pt}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{}{University of California, Riverside}{Individual Taxation Project}{}{}{\vspace{1pt}
+\begin{itemize}
+    \item Prepared a complete Form 1040 individual income tax return incorporating W-2 wage income, itemized versus standard deduction analysis, dependent claims, and Child Tax Credit eligibility under current IRS guidelines
+    \item Collaborated in an 8-person team; accuracy validated through course instructor review
+\end{itemize}}}
+
+\needspace{5\baselineskip}
+\item{\cventry{}{University of California, Riverside}{Tax Analysis and Entity Structure Project}{}{}{\vspace{1pt}
+\begin{itemize}
+    \item Evaluated tax implications of LLC versus C-Corporation structures for multiple owners across different income levels, using real-world business scenarios
+    \item Calculated and compared taxable income and tax liability across entity types, presenting findings and recommendations to a mock client
 \end{itemize}}}
 
 \end{itemize}
@@ -140,8 +175,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{2022--2026}{BS in Business Administration, Accounting and Auditing concentration}{University of California, Riverside}{Riverside, CA}{}{\vspace{1pt}
-Relevant coursework: Intermediate Financial Accounting, Accounting Information Systems, Individual Taxation, Corporation Tax, Quality Assurance in Auditing. Dean's Honors List (Summer 2025).
+\item{\cventry{Sep 2022 -- Jun 2026}{BS in Business Administration, Accounting and Auditing concentration}{University of California, Riverside}{Riverside, CA}{}{\vspace{1pt}
+Completed June 2026. Accounting major GPA: 3.5. CPA 150-hour educational requirement met. Relevant coursework: Intermediate Financial Accounting, Accounting Information Systems, Individual Taxation, Corporation Tax, Quality Assurance in Auditing. Dean's Honors List (Summer 2025).
 }}
 
 \end{itemize}
@@ -153,7 +188,7 @@ Relevant coursework: Intermediate Financial Accounting, Accounting Information S
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item English (native/fluent), Spanish.
+\item English (native/fluent), Spanish (conversational).
 \end{itemize}
 
 \end{document}
